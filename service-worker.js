@@ -1,5 +1,12 @@
-const CACHE_NAME = "starship-pwa-v1";
-const APP_SHELL = ["./", "./manifest.webmanifest", "./app-icon.svg", "./app-icon.png"];
+const CACHE_NAME = "starship-pwa-v2";
+const APP_SHELL = [
+  "./",
+  "./manifest.webmanifest",
+  "./app-icon.svg",
+  "./app-icon-192.png",
+  "./app-icon-512.png",
+  "./app-icon.png",
+];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
